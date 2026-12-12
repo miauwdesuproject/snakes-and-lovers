@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v1.8-code9/snakes-and-lovers-dev-v1.8-code9.apk",
-  "notes": "Menu Support: tiket game dan chat website."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v1.9-code10/snakes-and-lovers-dev-v1.9-code10.apk",
+  "notes": "Bubble notif tab Support, badge bawah sinkron, riwayat sesi ringkas + cari tanggal, menu Chat dihapus."
 }
