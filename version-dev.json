@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v2.1-code12/snakes-and-lovers-dev-v2.1-code12.apk",
-  "notes": "Tombol back HP diperbaiki: modal/preview tutup dulu, menu lain balik Beranda, Beranda dua kali baru keluar."
+  "versionCode": 13,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v2.2-code13/snakes-and-lovers-dev-v2.2-code13.apk",
+  "notes": "PIN Dev standar My Absensi: layar PIN 4-6 digit setelah login, salah 3x jeda 30 detik, atur/ubah/hapus PIN di Pengaturan."
 }
