@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v2.0-code11/snakes-and-lovers-dev-v2.0-code11.apk",
-  "notes": "Tiket selesai masuk arsip non-editable: daftar Aktif/Arsip terpisah, kolom balas dan Buka Lagi hilang, riwayat baca-saja."
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v2.1-code12/snakes-and-lovers-dev-v2.1-code12.apk",
+  "notes": "Tombol back HP diperbaiki: modal/preview tutup dulu, menu lain balik Beranda, Beranda dua kali baru keluar."
 }
