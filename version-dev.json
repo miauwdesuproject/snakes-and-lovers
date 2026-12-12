@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v1.3-code4/snakes-and-lovers-dev-v1.3-code4.apk",
-  "notes": "Bukti bayar pembeli sekarang bisa dilihat preview-nya di aplikasi Dev. Toast tidak nempel lagi, swipe ke bawah buat muat ulang, dan tombol back HP balik ke menu sebelumnya."
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v1.4-code5/snakes-and-lovers-dev-v1.4-code5.apk",
+  "notes": "Label status diperjelas: yang baru daftar tampil Pendaftar, setelah pembayaran terkonfirmasi, lalu Terdaftar/Aktif setelah di-approve. Pendaftar terbaru tampil di dashboard, menu Pembeli jadi menu User."
 }
