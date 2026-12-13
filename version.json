@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.4.3",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.4.3-code22/snakes-and-lovers-v1.4.3-code22.apk",
-  "notes": "Menu kartu buatan kalian di mode berdua 1 HP sekarang sama jelasnya kayak mode online: cover emas, instruksi, dan status aktifnya. Tema papan sekarang dipilih dengan swipe: tema besar jelas, sebelum dan sesudahnya samar di belakang, judul tema tetap sebaris. Header mode berdua lebih rapih tanpa ikon, semua tetap satu layar."
+  "versionCode": 23,
+  "versionName": "1.4.4",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.4.4-code23/snakes-and-lovers-v1.4.4-code23.apk",
+  "notes": "Kartu di layar main sekarang lebih panjang dan proporsional, tidak gepeng lagi. Tombol Lempar Dadu jadi capsule kecil di bawah dadu. Giliran tampil sebagai toast kecil transparan berbingkai kartu di atas papan, hilang begitu dadu dikocok. Lapisan samping tumpukan kartu tertutup dihilangkan, jadi posisi kartu emas tidak ketahuan."
 }
