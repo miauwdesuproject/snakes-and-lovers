@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v2.2-code13/snakes-and-lovers-dev-v2.2-code13.apk",
-  "notes": "PIN Dev standar My Absensi: layar PIN 4-6 digit setelah login, salah 3x jeda 30 detik, atur/ubah/hapus PIN di Pengaturan."
+  "versionCode": 14,
+  "versionName": "2.3",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v2.3-code14/snakes-and-lovers-dev-v2.3-code14.apk",
+  "notes": "Statistik pengunjung website: counter hari ini/7 hari/total, daftar kunjungan IP lokasi perangkat. Menu Pengaturan navigasi bawah diganti Statistik, Pengaturan tetap dari header."
 }
