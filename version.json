@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.4.4",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.4.4-code23/snakes-and-lovers-v1.4.4-code23.apk",
-  "notes": "Kartu di layar main sekarang lebih panjang dan proporsional, tidak gepeng lagi. Tombol Lempar Dadu jadi capsule kecil di bawah dadu. Giliran tampil sebagai toast kecil transparan berbingkai kartu di atas papan, hilang begitu dadu dikocok. Lapisan samping tumpukan kartu tertutup dihilangkan, jadi posisi kartu emas tidak ketahuan."
+  "versionCode": 24,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.5.0-code24/snakes-and-lovers-v1.5.0-code24.apk",
+  "notes": "Kartu tantangan sekarang timernya tidak langsung jalan: siap-siap dulu, lalu ketuk Mulai Timer. Kartu yang menunggu dibuka bergoyang pelan, kartu emas berkilau kena sinar. Ada Mode Otomatis: nyalakan saklar AUTO, game lempar dadu, buka kartu, jeda 30 detik buat siap-siap, timer jalan, lalu lanjut sendiri sampai selesai. Berlaku main berdua 1 HP dan ruangan 2 HP."
 }
