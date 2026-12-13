@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.3.4",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.3.4-code18/snakes-and-lovers-v1.3.4-code18.apk",
-  "notes": "Ditambah hot meter: bar merah animasi api di bawah papan menunjukkan tingkat panas permainan, naik seiring jumlah turn dan posisi tertinggi."
+  "versionCode": 19,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.4.0-code19/snakes-and-lovers-v1.4.0-code19.apk",
+  "notes": "Tema papan baru: Snakes & Lovers, Pantai, Candle Light Dinner, Pengantin Baru, Honeymoon, dan Tahun Baru, lengkap dengan dadu khas tiap tema dan cover kartu baru."
 }
