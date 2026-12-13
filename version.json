@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.4.2",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.4.2-code21/snakes-and-lovers-v1.4.2-code21.apk",
-  "notes": "Pilih bidak sekarang swipe: karakter besar jelas, sebelum dan sesudahnya samar di belakang. Lobby ruangan berdua satu layar, dua karakter kelihatan live. Bidak di papan lebih besar. Buka kartu cukup ketuk kartunya. Tumpukan kartu selesai bertumpuk natural. Kartu buatan kalian sekarang juga bisa dipakai di mode berdua 1 HP."
+  "versionCode": 22,
+  "versionName": "1.4.3",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.4.3-code22/snakes-and-lovers-v1.4.3-code22.apk",
+  "notes": "Menu kartu buatan kalian di mode berdua 1 HP sekarang sama jelasnya kayak mode online: cover emas, instruksi, dan status aktifnya. Tema papan sekarang dipilih dengan swipe: tema besar jelas, sebelum dan sesudahnya samar di belakang, judul tema tetap sebaris. Header mode berdua lebih rapih tanpa ikon, semua tetap satu layar."
 }
