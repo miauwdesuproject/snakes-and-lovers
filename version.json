@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.5.0-code24/snakes-and-lovers-v1.5.0-code24.apk",
-  "notes": "Kartu tantangan sekarang timernya tidak langsung jalan: siap-siap dulu, lalu ketuk Mulai Timer. Kartu yang menunggu dibuka bergoyang pelan, kartu emas berkilau kena sinar. Ada Mode Otomatis: nyalakan saklar AUTO, game lempar dadu, buka kartu, jeda 30 detik buat siap-siap, timer jalan, lalu lanjut sendiri sampai selesai. Berlaku main berdua 1 HP dan ruangan 2 HP."
+  "versionCode": 25,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.6.0-code25/snakes-and-lovers-v1.6.0-code25.apk",
+  "notes": "Kartu tantangan sekarang 5 tahap: Ringan, Sensual, Sedang, Hot, Paling Hot, naik tahapnya ikut turn dan hot meter, plus 5 kartu Paling Hot baru. Ada pilihan durasi permainan: Pemula maks 30 menit, Advance 60, Expert 90, Profesional 120, timer tiap kartu menyesuaikan. Ada tombol Sudah Orgasme Menyerah di bawah papan, tercatat menit dan turn berapa. Koleksi History di Pengaturan menyimpan rekor terlama dan record permainan kalian."
 }
