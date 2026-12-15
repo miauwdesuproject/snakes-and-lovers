@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v2.4-code15/snakes-and-lovers-dev-v2.4-code15.apk",
-  "notes": "Referral sinkron dashboard: promo persen, masa berlaku kode, kuota menyatu. Tiket tutup Solved berkategori. Email APK buat draft Gmail asli dan kirim langsung tanpa salin. Email Dev utama diperbarui."
+  "versionCode": 16,
+  "versionName": "2.5",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v2.5-code16/snakes-and-lovers-dev-v2.5-code16.apk",
+  "notes": "Tampilan referral dirapikan: kontrol kuota utuh tidak kepotong, tombol Batalkan sejajar, keterangan di bawahnya."
 }
