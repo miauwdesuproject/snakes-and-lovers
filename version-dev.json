@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v2.5-code16/snakes-and-lovers-dev-v2.5-code16.apk",
-  "notes": "Tampilan referral dirapikan: kontrol kuota utuh tidak kepotong, tombol Batalkan sejajar, keterangan di bawahnya."
+  "versionCode": 17,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v2.6-code17/snakes-and-lovers-dev-v2.6-code17.apk",
+  "notes": "Link download APK pembeli diperbarui ke code33 v1.9.4. Kirim email langsung diperbaiki: izin Gmail diverifikasi sebelum kirim, status jujur belum/terkirim dengan bukti ID Gmail, anti kirim dobel."
 }
