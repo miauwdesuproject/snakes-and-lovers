@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.9.0",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.9.0-code29/snakes-and-lovers-v1.9.0-code29.apk",
-  "notes": "Kartu tampil proporsional tidak melar, tahapan strip bertahap lebih adil, 20 kartu tantangan baru, item misteri 25 jenis di 15 kotak, dan rekomendasi kartu menyesuaikan permainan."
+  "versionCode": 30,
+  "versionName": "1.9.1",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.9.1-code30/snakes-and-lovers-v1.9.1-code30.apk",
+  "notes": "Teks kartu panjang kini mengecil otomatis dan bisa digeser, notifikasi besar saat item otomatis aktif, gerakan bidak dan swipe pilihan lebih halus, serta tampilan 3D lebih ringan."
 }
