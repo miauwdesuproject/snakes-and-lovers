@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.9.3",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.9.3-code32/snakes-and-lovers-v1.9.3-code32.apk",
-  "notes": "Ukuran bidak disesuaikan agar langkah jalan dan lari pas seperti standar semula."
+  "versionCode": 33,
+  "versionName": "1.9.4",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.9.4-code33/snakes-and-lovers-v1.9.4-code33.apk",
+  "notes": "Gerakan bidak diperbaiki: dadu 4-6 sekarang lari, langkah kaki kanan-kiri berirama untuk semua karakter."
 }
