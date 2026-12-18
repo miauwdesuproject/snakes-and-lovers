@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.9.2",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.9.2-code31/snakes-and-lovers-v1.9.2-code31.apk",
-  "notes": "Gerakan jalan dan lari bidak dikembalikan seperti semula, tampilan 3D tetap ringan, dan ukuran aplikasi lebih kecil."
+  "versionCode": 32,
+  "versionName": "1.9.3",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.9.3-code32/snakes-and-lovers-v1.9.3-code32.apk",
+  "notes": "Ukuran bidak disesuaikan agar langkah jalan dan lari pas seperti standar semula."
 }
