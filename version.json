@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
+  "versionCode": 34,
   "versionName": "1.9.4",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.9.4-code33/snakes-and-lovers-v1.9.4-code33.apk",
-  "notes": "Gerakan bidak diperbaiki: dadu 4-6 sekarang lari, langkah kaki kanan-kiri berirama untuk semua karakter."
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.9.5-code34/snakes-and-lovers-v1.9.5-code34.apk",
+  "notes": "Item misteri revisi: 15 item tersembunyi, 25 jenis, counter otomatis CARD ACTIVATED, tas item 3 slot lebih panjang, mode 1 HP anti salah tekan."
 }
