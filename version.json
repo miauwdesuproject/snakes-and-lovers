@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
+  "versionCode": 49,
   "versionName": "1.13.5",
   "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.5-code49/snakes-and-lovers-v1.13.5-code49.apk",
-  "notes": "Detail Title dan tampilan dapat item misteri kini seukuran kartu tantangan standar di mode landscape dan PC. Slot tas item dibuat persegi 1:1 dan ikon item di tas kini terlihat jelas."
+  "notes": "Title New Lovers kini memakai emblem dan plakat resmi, juga jadi ikon tab browser versi PC. Notifikasi sekotak lebih ringkas, teks item otomatis menyesuaikan, total kartu tampil di atas deck, dan suara ciuman serta ular diperbaiki di PC."
 }
