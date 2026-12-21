@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "1.13.8",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.8-code52/snakes-and-lovers-v1.13.8-code52.apk",
-  "notes": "Foto seleksi karakter HD sesuai warna baju, picker ilustrasi baju, Accessories hanya di lobby. Papan 2D dihapus, bidak Classic bergerak di Papan 3D. Musik latar repeat, tombol lobby berbunyi, dan game bisa dilanjutkan lintas HP dan PC dengan akun yang sama."
+  "versionCode": 53,
+  "versionName": "1.13.9",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.9-code53/snakes-and-lovers-v1.13.9-code53.apk",
+  "notes": "Semua couple kini 8 versi warna baju, picker icon baju saja tanpa teks, warna picker sama dengan foto dan bidak di game. Setting grafis dirapikan, title di layar portrait jadi chip normal, dots warna lama dihapus."
 }
