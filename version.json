@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "1.13.11",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.11-code55/snakes-and-lovers-v1.13.11-code55.apk",
-  "notes": "Tombol Lanjutkan Game Aktif kini tampil jelas di layar pilih mode lengkap dengan posisi terakhir, dan mulai game baru jadi pilihan sekunder dengan konfirmasi dua ketuk. Layout mode di PC dan HP tidak lagi keluar layar."
+  "versionCode": 56,
+  "versionName": "1.13.12",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.12-code56/snakes-and-lovers-v1.13.12-code56.apk",
+  "notes": "Perbaikan lanjutkan permainan lintas perangkat: game berdua satu layar kini benar-benar diteruskan saat pindah dari HP ke PC maupun sebaliknya, dengan posisi dan giliran terakhir. Bila gagal tersambung, permainan aktif tidak lagi tertimpa game baru."
 }
