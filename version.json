@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "1.13.9",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.9-code53/snakes-and-lovers-v1.13.9-code53.apk",
-  "notes": "Semua couple kini 8 versi warna baju, picker icon baju saja tanpa teks, warna picker sama dengan foto dan bidak di game. Setting grafis dirapikan, title di layar portrait jadi chip normal, dots warna lama dihapus."
+  "versionCode": 54,
+  "versionName": "1.13.10",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.10-code54/snakes-and-lovers-v1.13.10-code54.apk",
+  "notes": "Warna baju semua couple kini seragam V1-V8, picker mengikuti swipe karakter, setting grafis di PC diperbaiki. Run and Kiss tidak lagi memantul kena Cermin Balik, game lokal bisa dilanjutkan di perangkat lain dengan akun yang sama, capsule Mati dan daftar record dirapikan."
 }
