@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "1.12.1",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.12.1-code43/snakes-and-lovers-v1.12.1-code43.apk",
-  "notes": "Title di profile dan bar pemain tampil utuh, efek cinta di atas kepala, suara efek seimbang tanpa mengalahkan musik, keluar game tidak nyangkut, tas item lebih rapat, penanda giliran lebih kecil, ikon Portal Waktu lebih jelas."
+  "versionCode": 45,
+  "versionName": "1.13.1",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.1-code45/snakes-and-lovers-v1.13.1-code45.apk",
+  "notes": "Versi PC dan HP landscape full selayar sesuai tampilan baru, menu di tengah, tas dekat Hot Meter, tombol AUTO di bawah timer, title tampil di menu player, dadu bisa diketuk, layar HP otomatis berputar mengikuti posisi HP, data title suami istri tersinkron ke cloud."
 }
