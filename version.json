@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "1.13.13",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.13-code57/snakes-and-lovers-v1.13.13-code57.apk",
-  "notes": "Item misteri kini tersimpan dan bisa dipakai dengan benar, termasuk Portal Waktu yang otomatis masuk tas dan bisa dipakai sejak awal. Ada catatan item terpakai di atas tas, animasi Langkah Kilat baru, dan Accessories dihapus."
+  "versionCode": 58,
+  "versionName": "1.13.14",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.14-code58/snakes-and-lovers-v1.13.14-code58.apk",
+  "notes": "Perbaikan tampilan: slot tas portrait kini muat di dalam frame, dan Hot Meter landscape kembali gelap solid."
 }
