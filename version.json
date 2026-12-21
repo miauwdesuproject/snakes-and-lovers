@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "1.13.2",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.2-code46/snakes-and-lovers-v1.13.2-code46.apk",
-  "notes": "Perbaikan layar awal PC, lava Hot Meter hidup lagi, cluster bawah lebih kecil transparan dengan dadu besar, AUTO per pemain di atas tas masing-masing, menu rapat samping profile, teks kartu landscape menyesuaikan ukuran kartu, popup item lebih ringkas, panduan peringatan Play Protect di website."
+  "versionCode": 47,
+  "versionName": "1.13.3",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.3-code47/snakes-and-lovers-v1.13.3-code47.apk",
+  "notes": "Tampilan landscape dan PC lebih ringkas dan seragam: lobby, menu mode kanan-kiri, koin awal, teks deck menyesuaikan kartu, popup dapat item seukuran kartu, panduan dalam game lebih kecil, tas tidak menimpa Hot Meter, font kartu langsung ukuran pas, kartu ukuran tetap, cluster PC lebih besar dan terbaca, AUTO pindah ke atas sebelah Pengaturan."
 }
