@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "1.13.3",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.3-code47/snakes-and-lovers-v1.13.3-code47.apk",
-  "notes": "Tampilan landscape dan PC lebih ringkas dan seragam: lobby, menu mode kanan-kiri, koin awal, teks deck menyesuaikan kartu, popup dapat item seukuran kartu, panduan dalam game lebih kecil, tas tidak menimpa Hot Meter, font kartu langsung ukuran pas, kartu ukuran tetap, cluster PC lebih besar dan terbaca, AUTO pindah ke atas sebelah Pengaturan."
+  "versionCode": 48,
+  "versionName": "1.13.4",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.4-code48/snakes-and-lovers-v1.13.4-code48.apk",
+  "notes": "Detail Title dan tampilan dapat item misteri kini seukuran kartu tantangan standar di mode landscape dan PC. Slot tas item dibuat persegi 1:1 dan ikon item di tas kini terlihat jelas."
 }
