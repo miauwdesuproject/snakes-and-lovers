@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "1.13.12",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.12-code56/snakes-and-lovers-v1.13.12-code56.apk",
-  "notes": "Perbaikan lanjutkan permainan lintas perangkat: game berdua satu layar kini benar-benar diteruskan saat pindah dari HP ke PC maupun sebaliknya, dengan posisi dan giliran terakhir. Bila gagal tersambung, permainan aktif tidak lagi tertimpa game baru."
+  "versionCode": 57,
+  "versionName": "1.13.13",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.13-code57/snakes-and-lovers-v1.13.13-code57.apk",
+  "notes": "Item misteri kini tersimpan dan bisa dipakai dengan benar, termasuk Portal Waktu yang otomatis masuk tas dan bisa dipakai sejak awal. Ada catatan item terpakai di atas tas, animasi Langkah Kilat baru, dan Accessories dihapus."
 }
