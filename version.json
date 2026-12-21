@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "1.13.1",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.1-code45/snakes-and-lovers-v1.13.1-code45.apk",
-  "notes": "Versi PC dan HP landscape full selayar sesuai tampilan baru, menu di tengah, tas dekat Hot Meter, tombol AUTO di bawah timer, title tampil di menu player, dadu bisa diketuk, layar HP otomatis berputar mengikuti posisi HP, data title suami istri tersinkron ke cloud."
+  "versionCode": 46,
+  "versionName": "1.13.2",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.2-code46/snakes-and-lovers-v1.13.2-code46.apk",
+  "notes": "Perbaikan layar awal PC, lava Hot Meter hidup lagi, cluster bawah lebih kecil transparan dengan dadu besar, AUTO per pemain di atas tas masing-masing, menu rapat samping profile, teks kartu landscape menyesuaikan ukuran kartu, popup item lebih ringkas, panduan peringatan Play Protect di website."
 }
