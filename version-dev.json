@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v3.0-code21/snakes-and-lovers-dev-v3.0-code21.apk",
-  "notes": "Link download APK pembeli diperbarui ke code37 v1.9.8."
+  "versionCode": 22,
+  "versionName": "3.1",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/dev-v3.1-code22/snakes-and-lovers-dev-v3.1-code22.apk",
+  "notes": "Menu Materi baru: Link & Materi + Template Penawaran cloud, bisa tambah/edit/hapus langsung dari app tanpa update."
 }
