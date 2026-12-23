@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "1.13.21",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.21-code65/snakes-and-lovers-v1.13.21-code65.apk",
+  "versionCode": 66,
+  "versionName": "1.13.22",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.22-code66/snakes-and-lovers-v1.13.22-code66.apk",
   "notes": "Fix plat title semua tier: background pas frame, clip lama dilepas."
 }
