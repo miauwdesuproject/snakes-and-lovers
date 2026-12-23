@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "1.13.20",
-  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.20-code64/snakes-and-lovers-v1.13.20-code64.apk",
-  "notes": "Fix: logo emblem lama balik frame seragam, icon buff/Support mini atas tas, ayam Magic Chick GLB menggantikan bidak + asap, dadu hilang balik bisa putar."
+  "versionCode": 65,
+  "versionName": "1.13.21",
+  "apkUrl": "https://github.com/miauwdesuproject/snakes-and-lovers/releases/download/v1.13.21-code65/snakes-and-lovers-v1.13.21-code65.apk",
+  "notes": "Fix plat title semua tier: background pas frame, clip lama dilepas."
 }
